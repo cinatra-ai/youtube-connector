@@ -59,7 +59,8 @@
     "dependencies": [],
     "serverEntry": "./register",
     "sdkAbiRange": "^2",
-    "consumes": []
+    "consumes": [],
+    "mcpPrimitivePrefixes": ["youtube_"]
   },
   "scripts": {
     "test": "vitest run",
