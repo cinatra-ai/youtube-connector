@@ -60,7 +60,9 @@
     "serverEntry": "./register",
     "sdkAbiRange": "^2",
     "consumes": [],
-    "mcpPrimitivePrefixes": ["youtube_"]
+    "mcpPrimitivePrefixes": ["youtube_"],
+    "connectionKeys": ["youtube"],
+    "uiSurface": "bundled-react"
   },
   "scripts": {
     "test": "vitest run",
